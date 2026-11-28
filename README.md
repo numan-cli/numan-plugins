@@ -96,7 +96,6 @@ The `.github/workflows/daily-upstream-check.yml` workflow runs on a daily schedu
 - `FMotalleb/nu_plugin_desktop_notifications` @ `v0.116.0` → `nu_plugin_desktop_notifications` 0.116.0
 - `FMotalleb/nu_plugin_port_extension` @ `v0.116.0` → `nu_plugin_port_extension` 0.116.0
 - `FMotalleb/nu_plugin_image` @ `v0.116.0` → `nu_plugin_image` 0.116.0
-- `fdncred/nu_plugin_parquet` @ `v0.26.0` → `nu_plugin_parquet` 0.26.0
 - `fnuttens/nu_plugin_hmac` @ `0.27.0` → `nu_plugin_hmac` 0.27.0
 - `rhino-linux/nu_plugin_nutext` @ `0.6.2` → `nu_plugin_nutext` 0.6.2
 - `Euphrasiologist/nu_plugin_plot` @ `commit 5a1ca2a` → `nu_plugin_plot` 0.103.0
@@ -128,6 +127,7 @@ move to "Currently active" once the build succeeds and `verified_with` is popula
 - `drbrain/nu_plugin_prometheus` @ `v0.15.0` → `nu_plugin_prometheus` 0.15.0 _(bumped from 0.14.0)_
 - `fdncred/nu_plugin_emoji` @ `v0.26.0` → `nu_plugin_emoji` 0.26.0 _(bumped from 0.25.0)_
 - `fdncred/nu_plugin_json_path` @ `v0.27.0` → `nu_plugin_json_path` 0.27.0 _(bumped from 0.26.1)_
+- `fdncred/nu_plugin_parquet` @ `v0.27.0` → `nu_plugin_parquet` 0.27.0 _(bumped from 0.26.0)_
 - `Kissaki/nu_plugin_bson` @ `v26.1170.0` → `nu_plugin_bson` 26.1170.0 _(bumped from 26.1160.0)_
 - `fdncred/nu_plugin_jwalk` @ `v0.31.0` → `nu_plugin_jwalk` 0.31.0 _(bumped from 0.30.0)_
 - `fdncred/nu_plugin_strutils` @ `v0.26.0` → `nu_plugin_strutils` 0.26.0 _(bumped from 0.25.0)_
