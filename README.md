@@ -92,7 +92,6 @@ The `.github/workflows/daily-upstream-check.yml` workflow runs on a daily schedu
 
 ## Currently active
 
-- `cptpiepmatz/nu-plugin-highlight` @ `v1.4.17+0.115.1` → `nu_plugin_highlight` 1.4.17
 - `FMotalleb/nu_plugin_desktop_notifications` @ `v0.116.0` → `nu_plugin_desktop_notifications` 0.116.0
 - `FMotalleb/nu_plugin_port_extension` @ `v0.116.0` → `nu_plugin_port_extension` 0.116.0
 - `FMotalleb/nu_plugin_image` @ `v0.116.0` → `nu_plugin_image` 0.116.0
@@ -119,6 +118,7 @@ plugin protocol handshake and corrected after a successful Nu 0.101.0 lifecycle.
 These plugins are in `manifest.json` but have not yet been built by CI. They will
 move to "Currently active" once the build succeeds and `verified_with` is populated.
 
+- `cptpiepmatz/nu-plugin-highlight` @ `v1.4.18+0.117.0` → `nu_plugin_highlight` 1.4.18 _(bumped from 1.4.17)_
 - `fdncred/nu_plugin_regex` @ `v0.26.0` → `nu_plugin_regex` 0.26.0 _(bumped from 0.25.0)_
 - `dead10ck/nu_plugin_dns` @ `v4.0.15` → `nu_plugin_dns` 4.0.15 _(bumped from 4.0.14)_
 - `idanarye/nu_plugin_skim` @ `v0.32.0` → `nu_plugin_skim` 0.32.0 _(bumped from 0.31.0)_
