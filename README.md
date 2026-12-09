@@ -127,7 +127,7 @@ move to "Currently active" once the build succeeds and `verified_with` is popula
 - `fdncred/nu_plugin_emoji` @ `v0.26.0` → `nu_plugin_emoji` 0.26.0 _(bumped from 0.25.0)_
 - `fdncred/nu_plugin_json_path` @ `v0.27.0` → `nu_plugin_json_path` 0.27.0 _(bumped from 0.26.1)_
 - `fdncred/nu_plugin_parquet` @ `v0.27.0` → `nu_plugin_parquet` 0.27.0 _(bumped from 0.26.0)_
-- `Kissaki/nu_plugin_bson` @ `v26.1170.0` → `nu_plugin_bson` 26.1170.0 _(bumped from 26.1160.0)_
+- `Kissaki/nu_plugin_bson` @ `v26.1170.1` → `nu_plugin_bson` 26.1170.1 _(bumped from 26.1170.0)_
 - `fnuttens/nu_plugin_hmac` @ `0.28.0` → `nu_plugin_hmac` 0.28.0 _(bumped from 0.27.0)_
 - `fdncred/nu_plugin_jwalk` @ `v0.31.0` → `nu_plugin_jwalk` 0.31.0 _(bumped from 0.30.0)_
 - `fdncred/nu_plugin_strutils` @ `v0.26.0` → `nu_plugin_strutils` 0.26.0 _(bumped from 0.25.0)_
