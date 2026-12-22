@@ -120,14 +120,14 @@ move to "Currently active" once the build succeeds and `verified_with` is popula
 - `cptpiepmatz/nu-plugin-highlight` @ `v1.4.18+0.117.0` → `nu_plugin_highlight` 1.4.18 _(bumped from 1.4.17)_
 - `fdncred/nu_plugin_regex` @ `v0.26.0` → `nu_plugin_regex` 0.26.0 _(bumped from 0.25.0)_
 - `dead10ck/nu_plugin_dns` @ `v4.0.15` → `nu_plugin_dns` 4.0.15 _(bumped from 4.0.14)_
-- `idanarye/nu_plugin_skim` @ `v0.32.0` → `nu_plugin_skim` 0.32.0 _(bumped from 0.31.0)_
+- `idanarye/nu_plugin_skim` @ `v0.33.0` → `nu_plugin_skim` 0.33.0 _(bumped from 0.32.0)_
 - `fdncred/nu_plugin_file` @ `v0.29.0` → `nu_plugin_file` 0.29.0 _(bumped from 0.28.0)_
 - `Yethal/nu_plugin_hcl` @ `0.117.0` → `nu_plugin_hcl` 0.117.0 _(bumped from 0.116.1)_
 - `drbrain/nu_plugin_prometheus` @ `v0.15.0` → `nu_plugin_prometheus` 0.15.0 _(bumped from 0.14.0)_
 - `fdncred/nu_plugin_emoji` @ `v0.26.0` → `nu_plugin_emoji` 0.26.0 _(bumped from 0.25.0)_
 - `fdncred/nu_plugin_json_path` @ `v0.27.0` → `nu_plugin_json_path` 0.27.0 _(bumped from 0.26.1)_
 - `fdncred/nu_plugin_parquet` @ `v0.27.0` → `nu_plugin_parquet` 0.27.0 _(bumped from 0.26.0)_
-- `Kissaki/nu_plugin_bson` @ `v26.1170.1` → `nu_plugin_bson` 26.1170.1 _(bumped from 26.1170.0)_
+- `Kissaki/nu_plugin_bson` @ `v26.1180.1` → `nu_plugin_bson` 26.1180.1 _(bumped from 26.1170.1)_
 - `fnuttens/nu_plugin_hmac` @ `0.28.0` → `nu_plugin_hmac` 0.28.0 _(bumped from 0.27.0)_
 - `fdncred/nu_plugin_jwalk` @ `v0.31.0` → `nu_plugin_jwalk` 0.31.0 _(bumped from 0.30.0)_
 - `fdncred/nu_plugin_strutils` @ `v0.26.0` → `nu_plugin_strutils` 0.26.0 _(bumped from 0.25.0)_
@@ -137,7 +137,7 @@ move to "Currently active" once the build succeeds and `verified_with` is popula
 - `tonythethompson/nu_plugin_explore` @ `v0.114.1` → `nu_plugin_explore` 0.114.1 _(fork: bumped from Nu 0.102)_
 - `hulthe/nu_plugin_msgpack` @ `commit 38eb492` → `nu_plugin_msgpack` 0.90.1
 - `galuszkak/nu_plugin_bigquery` @ `v0.6.0` → `nu_plugin_bigquery` 0.6.0
-- `idanarye/nu_plugin_handlebars` @ `v0.4.0` → `nu_plugin_handlebars` 0.4.0
+- `idanarye/nu_plugin_handlebars` @ `v0.5.0` → `nu_plugin_handlebars` 0.5.0
 - `JosephTLyons/nu_plugin_units` @ `v0.1.9` → `nu_plugin_units` 0.1.9
 - `kaathewisegit/nugins` @ `commit 2fe5276` → `nu_plugin_endecode` 0.114.1
 - `wangjiawen2013/charton` @ `v0.9.0` → `nu_plugin_charton` 0.9.0 _(workspace member crate; built via cargo_package)_
