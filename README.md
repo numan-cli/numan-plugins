@@ -122,12 +122,12 @@ move to "Currently active" once the build succeeds and `verified_with` is popula
 - `dead10ck/nu_plugin_dns` @ `v4.0.15` → `nu_plugin_dns` 4.0.15 _(bumped from 4.0.14)_
 - `idanarye/nu_plugin_skim` @ `v0.33.0` → `nu_plugin_skim` 0.33.0 _(bumped from 0.32.0)_
 - `fdncred/nu_plugin_file` @ `v0.29.0` → `nu_plugin_file` 0.29.0 _(bumped from 0.28.0)_
-- `Yethal/nu_plugin_hcl` @ `0.117.0` → `nu_plugin_hcl` 0.117.0 _(bumped from 0.116.1)_
+- `Yethal/nu_plugin_hcl` @ `0.118.0` → `nu_plugin_hcl` 0.118.0 _(bumped from 0.117.0)_
 - `drbrain/nu_plugin_prometheus` @ `v0.15.0` → `nu_plugin_prometheus` 0.15.0 _(bumped from 0.14.0)_
 - `fdncred/nu_plugin_emoji` @ `v0.26.0` → `nu_plugin_emoji` 0.26.0 _(bumped from 0.25.0)_
 - `fdncred/nu_plugin_json_path` @ `v0.27.0` → `nu_plugin_json_path` 0.27.0 _(bumped from 0.26.1)_
 - `fdncred/nu_plugin_parquet` @ `v0.27.0` → `nu_plugin_parquet` 0.27.0 _(bumped from 0.26.0)_
-- `Kissaki/nu_plugin_bson` @ `v26.1180.1` → `nu_plugin_bson` 26.1180.1 _(bumped from 26.1170.1)_
+- `Kissaki/nu_plugin_bson` @ `v26.1180.2` → `nu_plugin_bson` 26.1180.2 _(bumped from 26.1180.1)_
 - `fnuttens/nu_plugin_hmac` @ `0.28.0` → `nu_plugin_hmac` 0.28.0 _(bumped from 0.27.0)_
 - `fdncred/nu_plugin_jwalk` @ `v0.31.0` → `nu_plugin_jwalk` 0.31.0 _(bumped from 0.30.0)_
 - `fdncred/nu_plugin_strutils` @ `v0.26.0` → `nu_plugin_strutils` 0.26.0 _(bumped from 0.25.0)_
